@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64">
+  <title>Dwi Purnomo</title>
+  <defs>
+    <linearGradient id="dpf-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#dpf-bg)"/>
+  <path fill="#ffffff" fill-rule="evenodd" d="M11 18H19A14 14 0 0 1 19 46H11Z M17 24H19A8 8 0 0 1 19 40H17Z"/>
+  <path fill="#a5b4fc" fill-rule="evenodd" d="M36 18H43A9 9 0 0 1 43 36H42V46H36Z M42 24H43A3 3 0 0 1 43 30H42Z"/>
+  <rect x="46" y="41" width="7" height="5" rx="1.5" fill="#818cf8"/>
+  <text x="80" y="31" font-family="'Plus Jakarta Sans', Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" letter-spacing="-0.5">Dwi Purnomo</text>
+  <text x="80" y="51" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#4f46e5" letter-spacing="2">WEB DEVELOPER</text>
+</svg>

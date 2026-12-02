@@ -9,6 +9,7 @@ use App\Models\SkillSection;
 use Illuminate\Http\Request;
 use App\Models\ProjectSection;
 use App\Models\ExperienceSection;
+use App\Models\SocialLink;
 use App\Http\Controllers\Controller;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Validator;
@@ -23,6 +24,7 @@ class FrontendController extends Controller
         $tools          = ToolSection::orderBy('id', 'DESC')->get();
         $projects       = ProjectSection::orderBy('id', 'DESC')->get();
         $experiences    = ExperienceSection::orderBy('id', 'DESC')->get();
+        $socialLinks    = SocialLink::active()->get();
         return view('index', [
             'homeSection'   => $homeSection,
             'aboutSection'  => $aboutSection,
@@ -30,6 +32,7 @@ class FrontendController extends Controller
             'tools'         => $tools,
             'projects'      => $projects,
             'experiences'   => $experiences,
+            'socialLinks'   => $socialLinks,
         ]);
     }
 

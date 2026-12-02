@@ -21,7 +21,8 @@ class DatabaseSeeder extends Seeder
 
         $this->call([
             HomeSectionSeeder::class,
-            AboutSectionSeeder::class
+            AboutSectionSeeder::class,
+            SocialLinkSeeder::class,
         ]);
     }
 }
