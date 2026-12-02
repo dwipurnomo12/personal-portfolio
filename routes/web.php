@@ -13,6 +13,7 @@ use App\Http\Controllers\AdminAboutSectionController;
 use App\Http\Controllers\AdminIntegrationsController;
 use App\Http\Controllers\AdminSkillSectionController;
 use App\Http\Controllers\AdminToolsSectionController;
+use App\Http\Controllers\AdminSocialLinkController;
 use App\Http\Controllers\AdminProjectsSectionController;
 use App\Http\Controllers\AdminExperienceSectionController;
 use Spatie\Analytics\Facades\Analytics;
@@ -25,7 +26,9 @@ Route::get('/projects/{id}', function ($id) {
     return response()->json($project);
 });
 Route::post('/send-email', [FrontendController::class, 'sendEmail']);
-Route::get('/generate-sitemap', [SitemapController::class, 'generate']);
+Route::get('/sitemap.xml', [SitemapController::class, 'index']);
+Route::get('/robots.txt', [SitemapController::class, 'robots']);
+Route::get('/llms.txt', [SitemapController::class, 'llms']);
 Route::get('/test-analytics', function () {
     $analytics = app('analytics');
     return $analytics->fetchVisitorsAndPageViews(Period::days(7));
@@ -63,6 +66,9 @@ Route::group(['middleware' => ['auth']], function () {
 
         Route::get('/tools-section/get-data', [AdminToolsSectionController::class, 'getTools']);
         Route::resource('/tools-section', AdminToolsSectionController::class);
+
+        Route::get('/social-links/get-data', [AdminSocialLinkController::class, 'getData']);
+        Route::resource('/social-links', AdminSocialLinkController::class)->only(['index', 'store', 'edit', 'update', 'destroy']);
 
         Route::get('/projects-section/get-data', [AdminProjectsSectionController::class, 'getProjects']);
         Route::get('/projects-section/slug', [AdminProjectsSectionController::class, 'slug']);

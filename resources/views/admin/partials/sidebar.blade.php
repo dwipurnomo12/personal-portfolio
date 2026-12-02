@@ -41,6 +41,10 @@
                <iconify-icon icon="fluent:window-dev-tools-24-regular"></iconify-icon>
                <span class="hide-menu">Tools</span>
            </a>
+           <a class="sidebar-link" href="/admin/social-links" aria-expanded="false">
+               <iconify-icon icon="mdi:share-variant-outline"></iconify-icon>
+               <span class="hide-menu">Social Links</span>
+           </a>
        </li>
        <li>
            <span class="sidebar-divider lg"></span>

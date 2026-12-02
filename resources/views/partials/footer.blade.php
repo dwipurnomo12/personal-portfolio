@@ -1,12 +1,7 @@
-    <footer class="footer py-5">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-12 col-12">
-                    <p class="copyright-text text-center">Dwi Purnomo - Personal Portfolio Website</p>
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </footer>
+<footer class="site-footer">
+    <div class="container">
+        <p>&copy; {{ date('Y') }} Dwi Purnomo. All rights reserved.</p>
+        @include('partials.social-links', ['class' => 'social-links-sm'])
+        <a href="#home" class="footer-top">Back to top <i class="uil uil-arrow-up"></i></a>
+    </div>
+</footer>
