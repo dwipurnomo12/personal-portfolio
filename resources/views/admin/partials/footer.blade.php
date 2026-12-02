@@ -1,3 +1,4 @@
-<div class="py-6 px-6 text-center">
-    <p class="mb-0 fs-4">Dwi Purnomo - Personal Portfolio Website</p>
-</div>
+<footer class="ad-footer">
+    <span>&copy; {{ date('Y') }} {{ config('seo.name') }} · Portfolio Admin</span>
+    <a href="/" target="_blank" rel="noopener">View site &rarr;</a>
+</footer>
